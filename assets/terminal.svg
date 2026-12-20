@@ -170,6 +170,41 @@
 <tspan x="178.8" y="501.5" fill="#63809f" font-weight="400">  vllm          gpu memory disclosure   </tspan>
 <tspan x="550.8" y="501.5" fill="#00f0ff" font-weight="700">5.3</tspan>
 </text>
+<g transform="translate(649 330.5)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4550;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-129289</text>
+<text x="154" fill="#63809f">php-fpm</text>
+<text x="272" fill="#63809f">request smuggling</text>
+<text x="482" fill="#ff3b5c">9.2</text>
+</g>
+<g transform="translate(649 359.0)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4718;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#c084fc">CVE-2026-115563</text>
+<text x="154" fill="#63809f">mcp python</text>
+<text x="272" fill="#63809f">issuer confusion</text>
+<text x="482" fill="#c084fc">7.5</text>
+</g>
+<g transform="translate(649 387.5)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4886;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#c084fc">CVE-2026-104850</text>
+<text x="154" fill="#63809f">mcp ts</text>
+<text x="272" fill="#63809f">issuer confusion</text>
+<text x="482" fill="#c084fc">7.5</text>
+</g>
+<g transform="translate(649 416.0)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5054;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#f5b942">CVE-2026-121991</text>
+<text x="154" fill="#63809f">mod_ssl</text>
+<text x="272" fill="#63809f">use after free</text>
+<text x="482" fill="#f5b942">7.4</text>
+</g>
+<g transform="translate(649 444.5)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5222;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff9f2d">CVE-2026-141404</text>
+<text x="154" fill="#63809f">mod_http2</text>
+<text x="272" fill="#63809f">denial of service</text>
+<text x="482" fill="#ff9f2d">7.5</text>
+</g>
 <clipPath id="cl16"><rect x="28.0" y="514.0" width="287.0" height="24"><animate attributeName="width" values="0;0;287.0;287.0;0" keyTimes="0;0.5418;0.6477;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl16)" filter="url(#gT)" xml:space="preserve">
 <tspan x="30.0" y="530.0" fill="#39ffb0" font-weight="400">&#10095; </tspan>
