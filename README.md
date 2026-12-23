@@ -134,12 +134,12 @@ Nothing crashes. No sanitizer fires. Every individual line of the kernel looks c
 
 <!-- HTB:START -->
 <div align="center">
-  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=7305c16f" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
+  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=f73fb1b1" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
 </div>
 
 <div align="center">
 
-<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2026-12-23 05:58 UTC</b>.</sub>
+<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2026-12-23 13:45 UTC</b>.</sub>
 
 </div>
 
