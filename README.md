@@ -1,16 +1,26 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/hero.svg?v=6" alt="Aviral Srivastava" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/hero.svg?v=7" alt="Aviral Srivastava" width="100%" />
 </div>
 
 <div align="center">
-  <a href="https://pwnies.com/"><img src="https://img.shields.io/badge/PWNIE_AWARDS_2026-NOMINEE-f5b942?style=for-the-badge&logo=awesomelists&logoColor=f5b942&labelColor=0b0f1a" alt="Pwnie Awards 2026 Nominee" /></a>
+  <a href="https://news.risky.biz/risky-bulletin-pwnie-awards-2026-winners/"><img src="https://img.shields.io/badge/PWNIE_AWARDS_2026-NOMINEE-f5b942?style=for-the-badge&logo=awesomelists&logoColor=f5b942&labelColor=0b0f1a" alt="Pwnie Awards 2026 Nominee" /></a>
   <a href="https://www.linkedin.com/in/aviralsrivastava23/"><img src="https://img.shields.io/badge/LINKEDIN-0b0f1a?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0b0f1a" alt="LinkedIn" /></a>
   <a href="https://medium.com/@aviral23"><img src="https://img.shields.io/badge/MEDIUM-0b0f1a?style=for-the-badge&logo=medium&logoColor=FF2D95&labelColor=0b0f1a" alt="Medium" /></a>
   <a href="https://hackernoon.com/u/aviralxroot"><img src="https://img.shields.io/badge/HACKERNOON-0b0f1a?style=for-the-badge&logo=hackernoon&logoColor=39FFB0&labelColor=0b0f1a" alt="HackerNoon" /></a>
   <a href="https://sessionize.com/aviral-srivastava/"><img src="https://img.shields.io/badge/SPEAKER-0b0f1a?style=for-the-badge&logo=sessionize&logoColor=C084FC&labelColor=0b0f1a" alt="Sessionize" /></a>
   <a href="https://app.hackthebox.com/users/212766"><img src="https://img.shields.io/badge/HACKTHEBOX-0b0f1a?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=0b0f1a" alt="HackTheBox" /></a>
-  <a href="https://nvd.nist.gov/vuln/detail/CVE-2026-33017"><img src="https://img.shields.io/badge/CISA_KEV-0b0f1a?style=for-the-badge&logo=shieldsdotio&logoColor=FF2D55&labelColor=0b0f1a" alt="CISA KEV" /></a>
+  <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33017"><img src="https://img.shields.io/badge/CISA_KEV-0b0f1a?style=for-the-badge&logo=shieldsdotio&logoColor=FF2D55&labelColor=0b0f1a" alt="CISA KEV" /></a>
 </div>
+
+<div align="center">
+  <b><a href="https://www.aviralsrivastava.tech/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.aviralsrivastava.tech/resume.pdf">Résumé (PDF)</a> &nbsp; · &nbsp; <a href="https://scholar.google.com/citations?user=bwwumvAAAAAJ&amp;hl=en">Research papers</a></b>
+</div>
+
+## Product security at Amazon. Independent vulnerability research.
+
+At **Amazon Ads**, I review the security of services, cloud infrastructure and AI agents before launch. Outside work, I read the code behind the systems other engineers trust to enforce identity, isolate customers and keep data private.
+
+My independent research has led to **14 published CVEs**, including **three Critical** findings in Langflow, authentik and PHP-FPM. I also co-reported a [Critical OAuth2 Proxy advisory](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) rated **9.1**.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/pwnie.svg?v=1" alt="Pwnie Awards 2026 — Nominee, Best Server-Side / Cloud Bug" width="100%" />
@@ -18,54 +28,59 @@
 
 <div align="center">
 
-## `◈` PWNIE AWARDS 2026 — NOMINEE
+## `◈` LANGFLOW · 2026 PWNIE AWARDS NOMINEE
 
-<sub><b>BEST SERVER-SIDE / CLOUD BUG</b> · for <b>CVE-2026-33017</b> · announced at <b>DEF CON 34</b>, Las Vegas</sub>
+[Best Server-Side / Cloud Bug](https://news.risky.biz/risky-bulletin-pwnie-awards-2026-winners/) · **[CVE-2026-33017](https://www.aviralsrivastava.tech/cve/CVE-2026-33017/)** · **9.3 Critical**
 
 </div>
 
-> The Pwnies are the closest thing offensive security has to an industry ballot — the bugs your peers thought were the best work of the year. **CVE-2026-33017 was nominated for Best Server-Side / Cloud Bug in 2026.** It didn't take the statue at DEF CON 34. The nomination is the part I keep.
+I went back to a part of Langflow that had already been patched and found a second flaw. It allowed someone without an account to run code on the server behind an AI workflow. [The Hacker News](https://thehackernews.com/2026/03/critical-langflow-flaw-cve-2026-33017.html) interviewed me about the discovery.
 
-<table>
-<tr>
-<td width="33%" valign="top">
+| After disclosure | Independent record |
+|---|---|
+| **20 hours** | [Sysdig](https://www.sysdig.com/blog/cve-2026-33017-how-attackers-compromised-langflow-ai-pipelines-in-20-hours) observed the first exploitation attempts within 20 hours of the public advisory. [CISA](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33017) added the CVE to its Known Exploited Vulnerabilities catalog. |
+| **AI agent activity** | [Palo Alto Networks Unit 42](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/) observed an AI agent attempt to exploit the flaw. The attempt failed. |
+| **Protection and training** | [Check Point](https://research.checkpoint.com/2026/23rd-march-threat-intelligence-report/) added intrusion prevention coverage. [INE](https://ine.com/blog/they-patched-the-door-but-left-the-window-open-inside-langflows-cve-2026-33017) built a hands-on lab around the finding. |
 
-#### `▸` The bug
-An unauthenticated `exec()` sink reachable from Langflow's **public flow endpoint**. No credentials, no chained primitive, no exotic preconditions — one request to a documented route and you are running code on the orchestrator.
+<sub>[Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-33017/#cv-lab) · **[Medium](https://medium.com/@aviral23/cve-2026-33017-how-i-found-an-unauthenticated-rce-in-langflow-by-reading-the-code-they-already-dc96cdce5896)** · **[HackerNoon](https://hackernoon.com/u/aviralxroot)** · Advisory **[GHSA-vwmf-pq79-vjvx](https://github.com/langflow-ai/langflow/security/advisories/GHSA-vwmf-pq79-vjvx)** · **[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-33017)**</sub>
 
-</td>
-<td width="33%" valign="top">
+### Two flaws hidden for a decade
 
-#### `▸` Why it mattered
-Langflow sits *underneath* the AI stack — it holds model credentials, vector-store keys, and tool-call permissions. Compromising the orchestrator compromises everything it orchestrates. **CVSS 9.3 CRITICAL.**
+**Samba · [CVE-2026-135115](https://www.samba.org/samba/security/CVE-2026-135115.html) · 8.8 High**
 
-</td>
-<td width="34%" valign="top">
+I found an **11-year-old flaw** in Samba. On an Active Directory domain controller, an ordinary local user could gain control of the entire domain. [Samba](https://www.samba.org/samba/security/CVE-2026-135115.html) names me as the original reporter. [Red Hat](https://www.cve.org/CVERecord?id=CVE-2026-135115) and [Canonical](https://ubuntu.com/security/notices/USN-9885-1) credit me by name.
 
-#### `▸` What happened next
-Added to the **CISA KEV** catalog. Exploited in the wild **within 20 hours** of disclosure. Covered by The Hacker News, Help Net Security, Infosecurity, Sysdig, and Qualys — quoted by name as the discoverer.
+[How I found it](https://medium.com/@aviral23/cve-2026-135115-how-i-found-an-11-year-old-samba-vulnerability-that-turns-a-local-user-into-a-ab73efce0b20) · [Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-135115/#cv-lab) · [California cybersecurity advisory](https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Samba-Patches-Unauthenticated-Memory-Disclosure-in-svcctl-Service.pdf) · [Ghana’s GARNET CSIRT](https://csirt.garnet.edu.gh/advisories/2026-021-samba-unauthenticated-password-hash-disclosure/)
 
-</td>
-</tr>
-</table>
+**PHP-FPM · [CVE-2026-129289](https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6) · 9.2 Critical**
 
-<sub>Writeups: **[Medium](https://medium.com/@aviral23/cve-2026-33017-how-i-found-an-unauthenticated-rce-in-langflow-by-reading-the-code-they-already-dc96cdce5896)** · **[HackerNoon](https://hackernoon.com/u/aviralxroot)** · Advisory **[GHSA-vwmf-pq79-vjvx](https://github.com/langflow-ai/langflow/security/advisories/GHSA-vwmf-pq79-vjvx)** · **[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-33017)**</sub>
+I co-reported a **10-year-old flaw** in how PHP-FPM handled consecutive requests on a persistent connection. It could lead to remote code execution. [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) quoted my account of the discovery. PHP shipped the fix in `8.2.36`, `8.3.37`, `8.4.28` and `8.5.13`.
+
+<sub>**[My PHP-FPM write-up](https://medium.com/@aviral23/cve-2026-129289-how-i-found-a-critical-php-fpm-request-smuggling-rce-hidden-since-php-5-6-a62b4bee14b9)** · [Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-129289/#cv-lab) · [PowerSEC](https://powersec.io/blog/cve-2026-129289-wordpress-php-fpm-update)</sub>
+
+### Identity infrastructure
+
+**authentik · [CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086) · 9.3 Critical**
+
+I was reviewing an earlier fix when I independently found another login bypass in nginx forward auth. Affected applications could accept reads and writes from a visitor who had never signed in. [VulnCheck](https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-nginx-forward-auth-path-normalization) lists me among the finders.
+
+[My write-up](https://medium.com/@aviral23/cve-2026-160086-authentik-patched-an-authentication-bypass-i-found-another-way-in-35fb57eb2eee) · [Vendor advisory](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) · [CVSS 4.0 and 3.1](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=4" alt="root@aviral — whoami" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=5" alt="root@aviral — whoami" width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=8" alt="Twelve assigned CVEs" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=9" alt="14 published CVEs, including three Critical" width="100%" />
 </div>
 
-### `▓` Apache HTTP Server — TLS & HTTP/2
+### `▓` Apache HTTP Server · TLS & HTTP/2
 
-> Two findings in **Apache HTTP Server**, both fixed in **2.4.72** on December 9, 2026. Apache rated both **Important**. The scores below are Red Hat’s.
+> I reported the HTTP/2 issue and co-reported the TLS issue in **Apache HTTP Server**. Both were fixed in **2.4.72** on December 9, 2026. Apache rated both **Important**. The scores below are Red Hat’s.
 
 | CVE | Target | Finding | Severity | Advisory · Fix |
 |---|---|---|---|---|
@@ -76,7 +91,7 @@ Added to the **CISA KEV** catalog. Exploited in the wild **within 20 hours** of 
 
 ### `▓` The 2026 Batch — Agentic Platforms & MCP Clients
 
-> Six CVEs across the official Python and TypeScript MCP client SDKs and two agentic workflow platforms. Both MCP findings were **co-reported**; the advisories credit eight accounts for Python and seven for TypeScript.
+> Six CVEs across the official Python and TypeScript MCP client SDKs and two agentic workflow platforms. I co-reported both MCP issues alongside seven other accounts for Python and six for TypeScript.
 
 | CVE | Target | Finding | Severity | Advisory · Fix |
 |---|---|---|---|---|
@@ -91,24 +106,14 @@ Added to the **CISA KEV** catalog. Exploited in the wild **within 20 hours** of 
 
 <sub>Research writing: [Two OAuth flaws in the official MCP SDKs](https://medium.com/@aviral23/i-found-two-oauth-security-flaws-in-the-official-mcp-sdks-038e377dc992) · [Three CVEs in Activepieces](https://medium.com/@aviral23/three-cves-in-activepieces-the-sandbox-was-real-the-code-just-didnt-run-inside-it-13cc2b4cda85)</sub>
 
-### `▓` PHP-FPM — CVE-2026-129289
-
-> Request smuggling in PHP's FastCGI Process Manager. **Co-reported**; the advisory credits three reporters.
-
-| CVE | Target | Finding | Severity | Advisory · Fix |
-|---|---|---|---|---|
-| **[CVE-2026-129289](https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6)** | **PHP-FPM** | **Request smuggling**: when a script leaves the HTTP request body unread, FPM does not drain it, so on a kept-alive FastCGI connection the leftover bytes are parsed as a new request | `9.2 CRITICAL` <sub>CVSS 4.0</sub><br><sub>CWE-444 · CWE-670</sub> | [GHSA-qc49-hpvq-g2w6](https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6)<br><sub>fixed in `8.2.36` / `8.3.37` / `8.4.28` / `8.5.13`</sub> |
-
-<sub>**[My PHP-FPM write-up](https://medium.com/@aviral23/cve-2026-129289-how-i-found-a-critical-php-fpm-request-smuggling-rce-hidden-since-php-5-6-a62b4bee14b9)** · [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) · [PowerSEC](https://powersec.io/blog/cve-2026-129289-wordpress-php-fpm-update)</sub>
-
 <table>
 <tr>
 <td width="42%" align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/badge.svg?v=6" alt="Operator credential" width="290" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/badge.svg?v=7" alt="Operator credential" width="290" />
 </td>
 <td width="58%" valign="middle">
 
-#### `▸` CVE-2026-53923 — the one I like most
+#### `▸` vLLM · CVE-2026-53923
 
 A **32-bit integer truncation** in vLLM's GGUF dequantization kernels. The kernel processes fewer elements than it allocated, so the tail of the output tensor is never written — it just keeps whatever was in GPU memory before.
 
@@ -118,7 +123,7 @@ Nothing crashes. No sanitizer fires. Every individual line of the kernel looks c
 
 `CVSS 5.3` · `CWE-681` + `CWE-200` · [GHSA-5jv2-g5wq-cmr4](https://github.com/vllm-project/vllm/security/advisories/GHSA-5jv2-g5wq-cmr4)
 
-<sub>Writeups: **[Medium](https://medium.com/@aviral23/cve-2026-53923-how-a-32-bit-integer-in-vllm-leaks-one-users-gpu-memory-into-another-s-7f726bf5bb23)** · **[HackerNoon](https://hackernoon.com/the-32-bit-integer-that-leaks-your-neighbors-gpu-memory-a-deep-dive-into-cve-2026-53923-in-vllm)**</sub>
+<sub>[Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-33017/#cv-lab) · **[Medium](https://medium.com/@aviral23/cve-2026-53923-how-a-32-bit-integer-in-vllm-leaks-one-users-gpu-memory-into-another-s-7f726bf5bb23)** · **[HackerNoon](https://hackernoon.com/the-32-bit-integer-that-leaks-your-neighbors-gpu-memory-a-deep-dive-into-cve-2026-53923-in-vllm)**</sub>
 
 </td>
 </tr>
@@ -129,6 +134,8 @@ Nothing crashes. No sanitizer fires. Every individual line of the kernel looks c
 <div align="center">
 
 ## `◈` RANGE TIME — HACK THE BOX
+
+Personal best · **#34 worldwide** · **#10 in the United States**
 
 </div>
 
@@ -150,20 +157,18 @@ Nothing crashes. No sanitizer fires. Every individual line of the kernel looks c
 
 ### `▓` AnythingLLM — CVE-2026-32628
 
-SQL injection in an AI agent platform. **High severity.** [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-32628) · [Research writeup](https://medium.com/@aviral23/i-found-a-sql-injection-in-an-ai-agent-ab2a02448047).
+SQL injection in an AI agent platform. [**7.7 High**](https://github.com/Mintplex-Labs/anything-llm/security/advisories/GHSA-jwjx-mw2p-5wc7) · [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-32628) · [Research writeup](https://medium.com/@aviral23/i-found-a-sql-injection-in-an-ai-agent-ab2a02448047).
 
-### `▓` Independent Bug Reports — Disclosed Without CVE
+### `▓` Additional public disclosures
 
-> Valid, reproducible findings where the vendor declined assignment (often behind a retroactive documentation shield). Published anyway.
+I co-reported an authentication bypass in [OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) affecting deployments with path-based access rules. **GHSA-63jm-59jj-478j** carries a **9.1 Critical** rating and is counted separately from the 14 published CVEs.
 
 | Target | Finding | Severity | Status |
 |---|---|---|---|
-| **XGBoost** `×5` | Heap OOB in tree node access · UBJSON parser memory corruption · Parallel tree double-free · Unsafe `pickle.loads()` on network data (CWE-502) · Hardcoded `0xff99` magic as Rabit tracker auth (CWE-798) | `CRITICAL` / `HIGH` | Vendor declined — "performance + resourcing". Full writeup on [Medium](https://medium.com/@aviral23/i-found-5-security-vulnerabilities-in-xgboost-heres-what-happened-189327f97fbf) |
+| **XGBoost** `×5` | Native model loading, Python serialization and distributed training | Unrated by project | [My original report summary](https://medium.com/@aviral23/i-found-5-security-vulnerabilities-in-xgboost-heres-what-happened-189327f97fbf) · [Maintainer discussion](https://github.com/dmlc/xgboost/issues/12102) |
 | **Google `sentencepiece`** | Off-by-4 bounds check in `DecodePrecompiledCharsMap` → OOB read via crafted `.model` (UBSan-confirmed) | `MEDIUM` | Google VRP **#498463886** — tokenizer backbone of Gemma, T5, PaLM |
 | **Google `sentencepiece`** | Unvalidated trie values used as piece-array indices → heap OOB read in release builds | `HIGH` | Google VRP **#498465599** — upstream fix [PR #1207](https://github.com/google/sentencepiece/pull/1207) |
 | **vLLM** | LoRA adapter SSRF → RCE chain | `HIGH` | Closed via documentation shield. Public writeup |
-
-<sub>Separate from the twelve assigned CVEs above.</sub>
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
@@ -175,18 +180,29 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 
 <div align="center">
 
-## `◈` STANDARDS BODY CONTRIBUTIONS
+## `◈` CODE, STANDARDS & RESEARCH
 
 </div>
 
-| Body | Contribution | Detail |
-|---|---|---|
-| **NIST** | OLIR Catalog Mapping — **live** | First AI-security framework mapping in the NIST Online Informative References catalog: **OWASP LLM Top 10 v2.0 → NIST CSF 2.0**, with **169 relationship entries** covering 77 of 106 CSF subcategories. Listed Point of Contact on the NIST CSRC website. |
-| **MITRE** | CWE / CAPEC submissions | Weakness submissions in Phase-03 review, derived from CVE-2026-33017 (AI workflow definition injection). |
+| Project | My contribution |
+|---|---|
+| [Google SentencePiece](https://github.com/google/sentencepiece/pull/1207) | Google merged my C++ patch for explicit key lengths and bounds checks in token accessors. |
+| [XGBoost](https://xgboost.readthedocs.io/en/latest/security.html) | My five reports helped prompt the project’s **first dedicated security disclosure page**. The [same pull request](https://github.com/dmlc/xgboost/pull/12113) hardened the C++ model loader with a [tree ID check](https://github.com/dmlc/xgboost/blob/v3.3.0/src/gbm/gbtree_model.cc#L100) matching my third report. It shipped in [XGBoost 3.3.0](https://xgboost.readthedocs.io/en/stable/changes/v3.3.0.html). |
+| [Kamailio](https://github.com/kamailio/kamailio-credits/pull/31) | The SIP server project added me to its contributor credits for security review of its source code. |
+| [NIST OLIR](https://csrc.nist.gov/projects/olir/informative-reference-catalog/details?referenceId=198) | NIST accepted my mapping of the **OWASP Top 10 for LLM Applications v2.0** to **NIST CSF 2.0** for its OLIR catalog. The final entry contains **169 relationships** covering **77 of 106** subcategories. |
+| **MITRE** | I submitted CWE and CAPEC proposals based on the Langflow finding. They are under review. |
+
+[Penn State](https://www.psu.edu/news/information-sciences-and-technology/story/ist-cybersecurity-graduate-named-rsa-conference-security) reported **more than 20 peer-reviewed publications** in its 2025 profile of my work.
+
+**Selected papers, workshops and preprints** · [Google Scholar](https://scholar.google.com/citations?user=bwwumvAAAAAJ&hl=en)
+
+- [The Fundamental Limits of LLM Unlearning](https://iclr.cc/virtual/2025/33328) · Sole author, BuildingTrust workshop at ICLR 2025.
+- [Attention Is Where You Attack](https://arxiv.org/abs/2605.00236) · 2026 preprint with Sourav Panda on the role of attention heads in model safety.
+- [R₀ for Agentic Tool-Networks](https://fast-workshop.github.io/aaai2026/) · Contributed talk, FAST workshop at AAAI 2026. We modeled how failures propagate between AI tools.
 
 <div align="center">
 
-## `◈` TRANSMISSIONS — INVITED TALKS
+## `◈` CONFERENCE TALKS
 
 <sub>Full speaker profile → <b><a href="https://sessionize.com/aviral-srivastava/">sessionize.com/aviral-srivastava</a></b></sub>
 
@@ -195,9 +211,9 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 | Year | Conference | Talk |
 |:---:|---|---|
 | `2026` | **BSides Las Vegas** | *Rejected-Input Programming: Exploiting Parsers That Say No Too Late* — Breaking Ground, Aug 5 |
-| `2026` | **RSAC 2026** | *From Prompt to Pager: Preparing for AI-Native Incidents Now* |
+| `2026` | **RSAC 2026** | [From Prompt to Pager: Preparing for AI-Native Incidents Now](https://www.rsaconference.com/library/presentation/usa/2026/from-prompt-to-pager-preparing-for-ai-native-incidents-now) · [March 25 program](https://aws.amazon.com/events/rsac-2026/) |
 | `2026` | **ISACA North America** | *Breaking the Loop: Offensive Testing of RL and Agentic AI Systems* |
-| `2026` | **CactusCon 14** | *Agents Under Siege: Live Attacks from RAG to Tool Calls* |
+| `2026` | **CactusCon 14** | [Agents Under Siege](https://www.youtube.com/watch?v=pWSD9qMxxpU) · 43:29 · [Incident response evidence](https://www.youtube.com/watch?v=pWSD9qMxxpU&t=2389s) |
 | `2025` | **CypherCon 2025** | *Deceiving the Deceivers: Offensive Security Strategies for Adversarial AI* |
 | `2025` | **BSidesSLC** | *Filling Gaps in AI Governance: How ISO/IEC 42001 Shapes AI Risk & Compliance* |
 | `2025` | **BSidesTC** | *ROP Alchemy: Universal Gadgets via Type Confusion* |
@@ -207,15 +223,18 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 
 <div align="center">
 
-## `◈` IN THE NEWS
+## `◈` PRESS & RESEARCH CREDIT
 
 </div>
 
-| Research | Selected coverage |
+| Research | Named credits and interviews |
 |---|---|
+| **Samba** | [Samba](https://www.samba.org/samba/security/CVE-2026-135115.html) writes “Originally reported by Aviral Srivastava.” [Red Hat](https://www.cve.org/CVERecord?id=CVE-2026-135115) and [Ubuntu](https://ubuntu.com/security/notices/USN-9885-1) also name me. |
+| **authentik** | [VulnCheck](https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-nginx-forward-auth-path-normalization) and the [maintainers](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) credit my GitHub handle, `Aviral2642`. |
+| **vLLM and MCP Python SDK** | Snyk credits me for the [vLLM discovery](https://security.snyk.io/vuln/SNYK-PYTHON-VLLM-17372775) and as a co-reporter on the [MCP Python SDK](https://security.snyk.io/vuln/SNYK-PYTHON-MCP-22733193). |
 | **Apache HTTP Server** | [Valtry](https://valtry.co.uk/news/apache-mod-http2-goaway-assertion-dos-cve-2026-141404) credits me for both findings. [Cyber Security News](https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/) and [SecurityOnline](https://securityonline.info/apache-2-4-72-security-update-cve-2026-137827/) cover the release. |
 | **PHP-FPM** | [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) quotes my analysis. [PowerSEC](https://powersec.io/blog/cve-2026-129289-wordpress-php-fpm-update), [SecNews](https://www.secnews.gr/en/759941/php-enimerose-asfaleias-dekemvriou/) and [Rhyno](https://rhyno.io/blogs/cybersecurity-news/php-remote-code-execution-flaws-december-2026/) also name me. |
-| **Langflow** | [The Hacker News](https://thehackernews.com/2026/03/critical-langflow-flaw-cve-2026-33017.html) and [Security Buzz](https://securitybuzz.com/cybersecurity-news/ai-pipeline-code-flaw-exposes-patch-cycle-times/) quote me on the disclosure. [Help Net Security](https://www.helpnetsecurity.com/2026/03/27/cve-2026-33017-cve-2026-33634-exploited/), [iThome](https://www.ithome.com.tw/news/174608) and [Trend Micro Taiwan](https://blog.trendmicro.com.tw/?p=91523) credit my research. |
+| **Langflow** | [The Hacker News](https://thehackernews.com/2026/03/critical-langflow-flaw-cve-2026-33017.html) and [Security Buzz](https://securitybuzz.com/cybersecurity-news/ai-pipeline-code-flaw-exposes-patch-cycle-times/) quote me on the disclosure. [Help Net Security](https://www.helpnetsecurity.com/2026/03/27/cve-2026-33017-cve-2026-33634-exploited/), [Security Boulevard](https://securityboulevard.com/2026/04/langchain-langflow-litellm-when-ais-foundation-code-becomes-the-attack-surface/), [iThome](https://www.ithome.com.tw/news/174606) and the [Cloud Security Alliance](https://labs.cloudsecurityalliance.org/wp-content/uploads/2026/03/CSA_research_note_langflow_cve_2026_33017_20260329-csa-styled.pdf) credit my research. |
 | **MCP TypeScript SDK** | [The Injection](https://theinjection.dev/items/mcp-typescript-sdk-oauth-credential-leak/) credits `Aviral2642`. [IBM](https://www.ibm.com/support/pages/security-bulletin-ibm-test-accelerator-z-uses-sdk-1260tgz-which-vulnerable-cve-2026-104850) documents the impact on Test Accelerator for Z. |
 
 <sub>[TechRound](https://techround.co.uk/cybersecurity/experts-comment-has-the-ai-race-made-the-world-less-safe/) · My commentary on AI safety &nbsp; · &nbsp; [Penn State News](https://www.psu.edu/news/information-sciences-and-technology/story/ist-cybersecurity-graduate-named-rsa-conference-security) · RSA Conference Security Scholar profile</sub>
@@ -223,10 +242,12 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 <details>
 <summary><b><code>▶</code> SIGNAL INTERCEPT — More coverage and security notices</b></summary>
 
-- **Apache HTTP Server** · [Valtry on mod_ssl](https://valtry.co.uk/news/apache-mod-ssl-sslverifyclient-use-after-free-cve-2026-121991) · [NHS England alert](https://digital.nhs.uk/cyber-alerts/2026/cc-4917) · [Ubuntu USN-9784-1](https://ubuntu.com/security/notices/USN-9784-1) · [FreeBSD](https://vuxml.freebsd.org/freebsd/d7df3f2e-f456-11f1-8d35-618324248633.html) · [Apache announcement via Openwall](https://www.openwall.com/lists/oss-security/2026/12/09/29)
-- **PHP-FPM** · [The Hacker News, November](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/) · [SecurityWeek](https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/) · [Aikido](https://www.aikido.dev/blog/php-security-release-19-november-2026-cve-2026-115560) · [Check Point](https://blog.checkpoint.com/security/new-php-vulnerabilities-what-organizations-need-to-know-and-how-check-point-customers-are-protected/) · [TechRitual](https://www.techritual.com/security/en/news/security-vuln-944803622/) · [NCSC Ireland](https://www.ncsc.gov.ie/pdfs/2611200238_Multiple_Critical_Vulnerabilities_PHP.pdf) · [University of Toronto](https://security.utoronto.ca/advisories/security-advisory-critical-php-security-release-session-engine-and-php-fpm-flaws/)
+- **Samba** · [California OES](https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Samba-Patches-Unauthenticated-Memory-Disclosure-in-svcctl-Service.pdf) · [GARNET CSIRT](https://csirt.garnet.edu.gh/advisories/2026-021-samba-unauthenticated-password-hash-disclosure/) · [ForeThreat](https://forethreat.com/news/samba-cve-2026-125632-cve-2026-135113-dec-2026/)
+- **authentik** · [CyberSIXT](https://cybersixt.com/originals/authentik-cve-2026-160086) · [Rescana](https://www.rescana.com/post/authentik-cve-2026-160087-cve-2026-160086-oauth2-proxy-authentication-bypass-upgrade-now) · [ForeThreat](https://forethreat.com/news/authentik-cve-2026-160086-nginx-forward-auth-bypass-dec-2026/)
+- **Apache HTTP Server** · [KrCERT/CC](https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&categoryCode=&menuNo=205020&nttId=73326&pageIndex=4&searchCnd=1&searchWrd=) · [Tenable Nessus](https://www.tenable.com/plugins/nessus/397523) · [Valtry on mod_ssl](https://valtry.co.uk/news/apache-mod-ssl-sslverifyclient-use-after-free-cve-2026-121991) · [NHS England alert](https://digital.nhs.uk/cyber-alerts/2026/cc-4917) · [Ubuntu USN-9784-1](https://ubuntu.com/security/notices/USN-9784-1) · [FreeBSD](https://vuxml.freebsd.org/freebsd/d7df3f2e-f456-11f1-8d35-618324248633.html) · [Apache announcement via Openwall](https://www.openwall.com/lists/oss-security/2026/12/09/29)
+- **PHP-FPM** · [NHS England](https://digital.nhs.uk/cyber-alerts/2026/cc-4900) · [Patchstack’s WordPress analysis](https://patchstack.com/articles/php-november-2026-security-release-wordpress/) · [The Hacker News, November](https://thehackernews.com/2026/11/php-fixes-7-critical-flaws-including.html) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/php-security-updates-fix-18-flaws-including-critical-rce-bugs/) · [SecurityWeek](https://www.securityweek.com/php-patches-seven-critical-rce-vulnerabilities/) · [Aikido](https://www.aikido.dev/blog/php-security-release-19-november-2026-cve-2026-115560) · [Check Point](https://blog.checkpoint.com/security/new-php-vulnerabilities-what-organizations-need-to-know-and-how-check-point-customers-are-protected/) · [TechRitual](https://www.techritual.com/security/en/news/security-vuln-944803622/) · [NCSC Ireland](https://www.ncsc.gov.ie/pdfs/2611200238_Multiple_Critical_Vulnerabilities_PHP.pdf) · [University of Toronto](https://security.utoronto.ca/advisories/security-advisory-critical-php-security-release-session-engine-and-php-fpm-flaws/)
 - **MCP TypeScript SDK** · [IBM Planning Analytics Local](https://www.ibm.com/support/pages/security-bulletin-ibm-planning-analytics-local-affected-security-vulnerabilities-5) · [IBM DevOps Solution Workbench](https://www.ibm.com/support/pages/security-bulletin-multiple-vulnerabilities-ibm-devops-solution-workbench-11) · [Red Hat](https://access.redhat.com/security/cve/cve-2026-104850)
-- **Langflow** · [The Hacker News weekly recap](https://thehackernews.com/2026/03/weekly-recap-cicd-backdoor-fbi-buys.html) · [iThome’s disclosure story](https://www.ithome.com.tw/news/174606) · [Barrack AI](https://blog.barrack.ai/langflow-exec-rce-cve-2026-33017/) · [CyberFlux](https://cyberflux.pl/wczoraj-agent-ai-wszedl-przez-langflow-i-wyczyscil-skarbiec-dzis-ta-sama-platforma-dostaje-trzecia-luke-tej-samej-klasy-bo-langflow-wykonuje-cudzy-kod-nie-przez-blad-lecz-przez-projekt/) · [Shattered](https://shattered.io/de/langflow-cve-2026-33017-rce-ki-pipelines-2026/)
+- **Langflow** · [The Hacker News weekly recap](https://thehackernews.com/2026/03/weekly-recap-cicd-backdoor-fbi-buys.html) · [iThome’s follow-up](https://www.ithome.com.tw/news/174608) · [Barrack AI](https://blog.barrack.ai/langflow-exec-rce-cve-2026-33017/) · [CyberFlux](https://cyberflux.pl/wczoraj-agent-ai-wszedl-przez-langflow-i-wyczyscil-skarbiec-dzis-ta-sama-platforma-dostaje-trzecia-luke-tej-samej-klasy-bo-langflow-wykonuje-cudzy-kod-nie-przez-blad-lecz-przez-projekt/) · [Shattered](https://shattered.io/de/langflow-cve-2026-33017-rce-ki-pipelines-2026/)
 
 [More coverage by CVE](https://www.aviralsrivastava.tech/#findings)
 
@@ -237,7 +258,9 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 
 <br>
 
-> Quoted by name as the discoverer across major security press. This is the bug that went on to be nominated for a Pwnie.
+- **[COFFSec](https://coffsec.medium.com/the-10-impactful-cves-of-2026-and-how-each-one-worked-4ae7aa35ec63)** included Langflow in its selection of ten impactful CVEs of 2026.
+- **[BleepingComputer](https://www.bleepingcomputer.com/news/security/hacker-uses-deepseek-ai-to-autonomously-attack-vulnerable-servers/)** covered Unit 42’s investigation.
+- **[Dark Reading](https://www.darkreading.com/vulnerabilities-threats/critical-flaw-langflow-ai-platform-under-attack)** · **[SecurityWeek](https://www.securityweek.com/critical-langflow-vulnerability-exploited-hours-after-public-disclosure/)** · **[CSO](https://www.csoonline.com/article/4151203/attackers-exploit-critical-langflow-rce-within-hours-as-cisa-sounds-alarm.html)**
 
 - **[The Hacker News](https://thehackernews.com/2026/03/critical-langflow-flaw-cve-2026-33017.html)** — *Critical Langflow Flaw CVE-2026-33017 Triggers Attacks within 20 Hours of Disclosure*
 - **[Help Net Security](https://www.helpnetsecurity.com/2026/03/27/cve-2026-33017-cve-2026-33634-exploited/)** — *CISA sounds alarm on Langflow RCE after rapid exploitation*
@@ -245,7 +268,7 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 - **[Sysdig Threat Research](https://www.sysdig.com/blog/cve-2026-33017-how-attackers-compromised-langflow-ai-pipelines-in-20-hours)** — *How attackers compromised Langflow AI pipelines in 20 hours*
 - **[Cloud Security Alliance](https://labs.cloudsecurityalliance.org/research/csa-research-note-langflow-cve-2026-33017-ai-platform-rce-20/)** — AI-assisted research notes
 - **[Qualys ThreatProtect](https://threatprotect.qualys.com/2026/03/26/cisa-added-langflow-vulnerability-to-its-known-exploited-vulnerabilities-catalog-cve-2026-33017/)** — *CISA Added Langflow Vulnerability to KEV Catalog*
-- **[Barrack AI](https://blog.barrack.ai/)** — *Langflow Got Hacked Twice Through the Same exec() Call*
+- **[Barrack AI](https://blog.barrack.ai/langflow-exec-rce-cve-2026-33017/)** — *Langflow Got Hacked Twice Through the Same exec() Call*
 - **[HackerNoon](https://hackernoon.com/u/aviralxroot)** — *CVE-2026-33017: Unauthenticated RCE in Langflow's Public Flow Endpoint Explained*
 - **[InfoSec Today](https://www.infosectoday.io/)** · **[CiberSafety](https://cibersafety.com/)**
 
@@ -258,6 +281,8 @@ SQL injection in an AI agent platform. **High severity.** [CVE record](https://w
 ## `◈` OPERATIONS — TOOLS & PIPELINES
 
 </div>
+
+[**AdversaryPilot**](https://github.com/Aviral2642/AdversaryPilot) maps security evaluations of language models and AI agents to MITRE ATLAS.
 
 <table>
 <tr>
@@ -305,10 +330,12 @@ Automated cryptographic challenge generation. MS thesis, Penn State.
 <td width="50%" valign="top">
 
 ### `▸` Experience
-**Security Engineer (L4)** — Amazon Ads Security
-<sub>Sunnyvale, CA · 2025 – Present</sub>
+**Security Engineer · Amazon Ads Product Security**<br>
+<sub>Sunnyvale, CA · June 2025 to present</sub>
 
-AppSec reviews · threat modeling · penetration testing · AI/ML security · agentic workflows · prompt injection · RAG hardening
+I lead security reviews across hundreds of services, APIs and cloud workloads. I assess how AI agents access tools and how services isolate customer data.
+
+I built a threat modeling assistant that cut assessment turnaround from days to hours.
 
 **Security Internships** `×6`
 <sub>Malware RE · secure DevOps · GRC</sub>
@@ -333,10 +360,12 @@ AppSec reviews · threat modeling · penetration testing · AI/ML security · ag
 </tr>
 </table>
 
-### `▸` Commendations
+### `▸` Certifications and commendations
+
+**OSCP** · **CCSK v5** · **CEH Practical** · [RSA Conference speaker](https://www.rsaconference.com/experts/aviral) · [RSA Security Scholar](https://www.psu.edu/news/information-sciences-and-technology/story/ist-cybersecurity-graduate-named-rsa-conference-security)
 
 <div align="center">
-  <a href="https://pwnies.com/"><img src="https://img.shields.io/badge/PWNIE_AWARDS_2026_NOMINEE-BEST_SERVER--SIDE_%2F_CLOUD_BUG-f5b942?style=for-the-badge&labelColor=0b0f1a" /></a>
+  <a href="https://news.risky.biz/risky-bulletin-pwnie-awards-2026-winners/"><img src="https://img.shields.io/badge/PWNIE_AWARDS_2026_NOMINEE-BEST_SERVER--SIDE_%2F_CLOUD_BUG-f5b942?style=for-the-badge&labelColor=0b0f1a" /></a>
   <br/>
   <img src="https://img.shields.io/badge/RSA_SECURITY_SCHOLAR-2025-FF2D95?style=for-the-badge&labelColor=0b0f1a" />
   <img src="https://img.shields.io/badge/CYBERSECURITY_INNOVATOR_OF_THE_YEAR-BSIDES_BLR-C084FC?style=for-the-badge&labelColor=0b0f1a" />

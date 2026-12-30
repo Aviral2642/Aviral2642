@@ -39,14 +39,14 @@
 <tspan x="48.6" y="74.0" fill="#dbe7f5" font-weight="400">whoami</tspan>
 </text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.0000;0.0383;0.0388" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/><rect class="cur" x="28.0" y="61.0" width="9" height="18" fill="#39ffb0" opacity=".9"><animate attributeName="x" values="28.0;28.0;108.4;108.4" keyTimes="0;0.0000;0.0282;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></g>
-<clipPath id="cl1"><rect x="28.0" y="86.5" width="603.2" height="24"><animate attributeName="width" values="0;0;603.2;603.2;0" keyTimes="0;0.0568;0.0677;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
+<clipPath id="cl1"><rect x="28.0" y="86.5" width="700.0" height="24"><animate attributeName="width" values="0;0;700.0;700.0;0" keyTimes="0;0.0568;0.0677;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl1)" filter="url(#gT)" xml:space="preserve">
 <tspan x="48.6" y="102.5" fill="#00f0ff" font-weight="700">AVIRAL SRIVASTAVA</tspan>
 </text>
 <text class="m" clip-path="url(#cl1)" xml:space="preserve">
 <tspan x="30.0" y="102.5" fill="#63809f" font-weight="400">  </tspan>
 <tspan x="48.6" y="102.5" fill="#00f0ff" font-weight="700">AVIRAL SRIVASTAVA</tspan>
-<tspan x="206.7" y="102.5" fill="#63809f" font-weight="400">   Security Engineer L4 &#183; Amazon Ads Security</tspan>
+<tspan x="206.7" y="102.5" fill="#63809f" font-weight="400">   Security Engineer &#183; Amazon Ads Product Security</tspan>
 </text>
 <clipPath id="cl2"><rect x="28.0" y="115.0" width="175.4" height="24"><animate attributeName="width" values="0;0;175.4;175.4;0" keyTimes="0;0.0736;0.1371;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl2)" filter="url(#gT)" xml:space="preserve">
@@ -58,15 +58,15 @@
 <tspan x="76.5" y="131.0" fill="#63809f" font-weight="400"> ./thesis.txt</tspan>
 </text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.0736;0.1472;0.1477" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/><rect class="cur" x="28.0" y="118.0" width="9" height="18" fill="#39ffb0" opacity=".9"><animate attributeName="x" values="28.0;28.0;201.4;201.4" keyTimes="0;0.0736;0.1371;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></g>
-<clipPath id="cl3"><rect x="28.0" y="143.5" width="603.2" height="24"><animate attributeName="width" values="0;0;603.2;603.2;0" keyTimes="0;0.1657;0.1766;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
+<clipPath id="cl3"><rect x="28.0" y="143.5" width="700.0" height="24"><animate attributeName="width" values="0;0;700.0;700.0;0" keyTimes="0;0.1657;0.1766;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl3)" xml:space="preserve">
 <tspan x="30.0" y="159.5" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="159.5" fill="#dbe7f5" font-weight="400">I don't break models. I break the infrastructure they run on &#8212;</tspan>
+<tspan x="48.6" y="159.5" fill="#dbe7f5" font-weight="400">I study the code that decides who can access what,</tspan>
 </text>
 <clipPath id="cl4"><rect x="28.0" y="172.0" width="566.0" height="24"><animate attributeName="width" values="0;0;566.0;566.0;0" keyTimes="0;0.1825;0.1934;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl4)" xml:space="preserve">
 <tspan x="30.0" y="188.0" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="188.0" fill="#dbe7f5" font-weight="400">orchestrators, tokenizers, serializers, inference engines.</tspan>
+<tspan x="48.6" y="188.0" fill="#dbe7f5" font-weight="400">from domain controllers to shared AI infrastructure.</tspan>
 </text>
 <clipPath id="cl5"><rect x="28.0" y="200.5" width="221.9" height="24"><animate attributeName="width" values="0;0;221.9;221.9;0" keyTimes="0;0.1993;0.2805;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl5)" filter="url(#gT)" xml:space="preserve">
@@ -103,7 +103,7 @@
 <tspan x="67.2" y="302.0" fill="#63809f" font-weight="400"> -l ./cves/</tspan>
 </text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.3427;0.4057;0.4062" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/><rect class="cur" x="28.0" y="289.0" width="9" height="18" fill="#39ffb0" opacity=".9"><animate attributeName="x" values="28.0;28.0;173.5;173.5" keyTimes="0;0.3427;0.3956;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></g>
-<clipPath id="cl9"><rect x="28.0" y="314.5" width="603.2" height="24"><animate attributeName="width" values="0;0;603.2;603.2;0" keyTimes="0;0.4242;0.4351;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
+<clipPath id="cl9"><rect x="28.0" y="314.5" width="700.0" height="24"><animate attributeName="width" values="0;0;700.0;700.0;0" keyTimes="0;0.4242;0.4351;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl9)" filter="url(#gT)" xml:space="preserve">
 <tspan x="48.6" y="330.5" fill="#ff3b5c" font-weight="700">CVE-2026-33017</tspan>
 <tspan x="550.8" y="330.5" fill="#ff3b5c" font-weight="700">9.3</tspan>
@@ -150,7 +150,7 @@
 <tspan x="30.0" y="444.5" fill="#63809f" font-weight="400">  </tspan>
 <tspan x="48.6" y="444.5" fill="#f5b942" font-weight="400">CVE-2026-32628</tspan>
 <tspan x="178.8" y="444.5" fill="#63809f" font-weight="400">  anythingllm   sql injection           </tspan>
-<tspan x="550.8" y="444.5" fill="#f5b942" font-weight="400">7.4</tspan>
+<tspan x="550.8" y="444.5" fill="#f5b942" font-weight="400">7.7</tspan>
 </text>
 <clipPath id="cl14"><rect x="28.0" y="457.0" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.5082;0.5192;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl14)" xml:space="preserve">
@@ -205,6 +205,20 @@
 <text x="272" fill="#63809f">denial of service</text>
 <text x="482" fill="#ff9f2d">7.5</text>
 </g>
+<g transform="translate(649 473)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5390;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-160086</text>
+<text x="154" fill="#8fb3d0">authentik</text>
+<text x="272" fill="#8fb3d0">login bypass</text>
+<text x="482" fill="#ff3b5c">9.3</text>
+</g>
+<g transform="translate(649 501.5)" class="m">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5558;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff8a3d">CVE-2026-135115</text>
+<text x="154" fill="#8fb3d0">samba</text>
+<text x="272" fill="#8fb3d0">privilege escalation</text>
+<text x="482" fill="#ff8a3d">8.8</text>
+</g>
 <clipPath id="cl16"><rect x="28.0" y="514.0" width="287.0" height="24"><animate attributeName="width" values="0;0;287.0;287.0;0" keyTimes="0;0.5418;0.6477;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl16)" filter="url(#gT)" xml:space="preserve">
 <tspan x="30.0" y="530.0" fill="#39ffb0" font-weight="400">&#10095; </tspan>
@@ -212,10 +226,10 @@
 <text class="m" clip-path="url(#cl16)" xml:space="preserve">
 <tspan x="30.0" y="530.0" fill="#39ffb0" font-weight="400">&#10095; </tspan>
 <tspan x="48.6" y="530.0" fill="#dbe7f5" font-weight="400">./disclose</tspan>
-<tspan x="141.6" y="530.0" fill="#63809f" font-weight="400"> --vendor-declined</tspan>
+<tspan x="141.6" y="530.0" fill="#63809f" font-weight="400"> --other-reports</tspan>
 </text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5418;0.6578;0.6583" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/><rect class="cur" x="28.0" y="517.0" width="9" height="18" fill="#39ffb0" opacity=".9"><animate attributeName="x" values="28.0;28.0;313.0;313.0" keyTimes="0;0.5418;0.6477;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></g>
-<clipPath id="cl17"><rect x="28.0" y="542.5" width="584.6" height="24"><animate attributeName="width" values="0;0;584.6;584.6;0" keyTimes="0;0.6763;0.6872;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
+<clipPath id="cl17"><rect x="28.0" y="542.5" width="620.0" height="24"><animate attributeName="width" values="0;0;620.0;620.0;0" keyTimes="0;0.6763;0.6872;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl17)" xml:space="preserve">
 <tspan x="30.0" y="558.5" fill="#63809f" font-weight="400">  </tspan>
 <tspan x="48.6" y="558.5" fill="#c084fc" font-weight="400">xgboost</tspan>
@@ -223,7 +237,7 @@
 <tspan x="188.1" y="558.5" fill="#c084fc" font-weight="400">sentencepiece</tspan>
 <tspan x="309.0" y="558.5" fill="#63809f" font-weight="400"> &#215;2  &#183;  </tspan>
 <tspan x="383.4" y="558.5" fill="#c084fc" font-weight="400">vllm</tspan>
-<tspan x="420.6" y="558.5" fill="#dbe7f5" font-weight="400">  &#8594; published anyway</tspan>
+<tspan x="420.6" y="558.5" fill="#dbe7f5" font-weight="400">  &#183;  OAuth2 Proxy</tspan>
 </text>
 <clipPath id="cl18"><rect x="28.0" y="571.0" width="35.9" height="24"><animate attributeName="width" values="0;0;35.9;35.9;0" keyTimes="0;0.6931;0.7037;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl18)" filter="url(#gT)" xml:space="preserve">

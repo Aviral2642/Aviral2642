@@ -106,14 +106,14 @@
 <text x="210" y="359" text-anchor="middle" class="m" font-size="31" font-weight="700" letter-spacing="1" fill="#00f0ff" filter="url(#gS)">AS</text>
 <g clip-path="url(#cardClip)"><rect class="scanl" x="170" y="346" width="80" height="2" fill="#39ffb0" opacity=".55"/></g>
 <text x="210" y="418" text-anchor="middle" class="m" font-size="15.5" font-weight="700" letter-spacing="1.2" fill="#eaf6ff">AVIRAL SRIVASTAVA</text>
-<text x="210" y="437" text-anchor="middle" class="m" font-size="9.4" letter-spacing="2.1" fill="#c084fc">OFFENSIVE AI &#183; ML INFRASTRUCTURE</text>
+<text x="210" y="437" text-anchor="middle" class="m" font-size="9.4" letter-spacing="2.1" fill="#c084fc">PRODUCT SECURITY &#183; RESEARCH</text>
 <line x1="78" y1="452" x2="342" y2="452" stroke="#00f0ff" stroke-width="1" opacity=".2"/>
-<text x="78" y="472" class="m" font-size="9.6" letter-spacing="1.5" fill="#7f9ab5">CLEARANCE</text>
-<text x="342" y="472" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#39ffb0">ROOT</text>
+<text x="78" y="472" class="m" font-size="9.6" letter-spacing="1.5" fill="#7f9ab5">CRITICAL CVEs</text>
+<text x="342" y="472" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#39ffb0">03</text>
 <text x="78" y="487" class="m" font-size="9.6" letter-spacing="1.5" fill="#f5b942">PWNIE NOMINEE</text>
 <text x="342" y="487" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#f5b942" filter="url(#gS)">2026</text>
 <text x="78" y="505" class="m" font-size="9.6" letter-spacing="1.5" fill="#7f9ab5">CVEs ASSIGNED</text>
-<text x="342" y="505" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#00f0ff">12</text>
+<text x="342" y="505" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#00f0ff">14</text>
 <text x="78" y="523" class="m" font-size="9.6" letter-spacing="1.5" fill="#7f9ab5">CISA KEV</text>
 <text x="342" y="523" text-anchor="end" class="m" font-size="10.4" font-weight="700" letter-spacing="1" fill="#ff2d55">01</text>
 <text x="78" y="541" class="m" font-size="9.6" letter-spacing="1.5" fill="#7f9ab5">CONF TALKS</text>
@@ -186,7 +186,7 @@
 <rect x="327.8" y="556" width="3.2" height="26" fill="#cfe6f5" opacity=".82"/>
 <rect x="333.8" y="556" width="1" height="26" fill="#cfe6f5" opacity=".82"/>
 <rect x="337.6" y="556" width="3.2" height="26" fill="#cfe6f5" opacity=".82"/>
-<text x="210" y="596" text-anchor="middle" class="m" font-size="8" letter-spacing="3" fill="#5f89a8">AS&#8211;2642 &#183; PWNIE &#183; KEV &#183; CVE &#215;12</text>
+<text x="210" y="596" text-anchor="middle" class="m" font-size="8" letter-spacing="3" fill="#5f89a8">AS&#8211;2642 &#183; PWNIE &#183; KEV &#183; CVE &#215;14</text>
 </g>
 </g>
 </svg>
