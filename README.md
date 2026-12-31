@@ -141,12 +141,12 @@ Personal best · **#34 worldwide** · **#10 in the United States**
 
 <!-- HTB:START -->
 <div align="center">
-  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=3130df47" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
+  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=75dd9893" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
 </div>
 
 <div align="center">
 
-<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2026-12-31 06:17 UTC</b>.</sub>
+<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2026-12-31 19:49 UTC</b>.</sub>
 
 </div>
 
