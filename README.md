@@ -141,16 +141,16 @@ Personal best · **#34 worldwide** · **#10 in the United States**
 
 <!-- HTB:START -->
 <div align="center">
-  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=60c8f723" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
+  <a href="https://app.hackthebox.com/users/212766"><img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/htb.svg?v=6358e177" alt="Hack The Box live telemetry — AviralxRoot" width="100%" /></a>
 </div>
 
 <div align="center">
 
-<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2027-01-01 19:50 UTC</b>.</sub>
+<sub>`◈` <b>LIVE</b> — <a href="https://github.com/Aviral2642/Aviral2642/blob/main/.github/workflows/htb-sync.yml"><code>htb-sync.yml</code></a> re-reads the Hack The Box API every six hours and redraws this card whenever a number moves. Last change <b>2027-01-02 06:08 UTC</b>.</sub>
 
 </div>
 
-> **AviralxRoot** — **Hacker** on points, **Prodigy III · level 89** on XP. Global **#535**, **496** points, **54** user and **35** root flags, **215** challenges, **72** Sherlock tasks, and **6** fortresses cleared end to end. Nothing on this card is typed by hand.
+> **AviralxRoot** — **Hacker** on points, **Prodigy III · level 89** on XP. Global **#533**, **496** points, **54** user and **35** root flags, **215** challenges, **72** Sherlock tasks, and **6** fortresses cleared end to end. Nothing on this card is typed by hand.
 <!-- HTB:END -->
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
