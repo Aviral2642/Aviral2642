@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/hero.svg?v=7" alt="Aviral Srivastava" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/hero.svg?v=8" alt="Aviral Srivastava" width="100%" />
 </div>
 
 <div align="center">
@@ -20,7 +20,7 @@
 
 At **Amazon Ads**, I review the security of services, cloud infrastructure and AI agents before launch. Outside work, I read the code behind the systems other engineers trust to enforce identity, isolate customers and keep data private.
 
-My independent research has led to **14 published CVEs**, including **three Critical** findings in Langflow, authentik and PHP-FPM. I also co-reported a [Critical OAuth2 Proxy advisory](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) rated **9.1**.
+My independent research has led to **15 published CVEs**, including **four Critical findings** in Langflow, authentik, OAuth2 Proxy and PHP-FPM. The latest is [CVE-2026-162896](https://www.cve.org/CVERecord?id=CVE-2026-162896), a 9.3 authentication bypass in OAuth2 Proxy.
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/pwnie.svg?v=1" alt="Pwnie Awards 2026 — Nominee, Best Server-Side / Cloud Bug" width="100%" />
@@ -39,6 +39,7 @@ I went back to a part of Langflow that had already been patched and found a seco
 | After disclosure | Independent record |
 |---|---|
 | **20 hours** | [Sysdig](https://www.sysdig.com/blog/cve-2026-33017-how-attackers-compromised-langflow-ai-pipelines-in-20-hours) observed the first exploitation attempts within 20 hours of the public advisory. [CISA](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33017) added the CVE to its Known Exploited Vulnerabilities catalog. |
+| **Fourth of 15** | [Detectify](https://detectify.com/vulnerability-intel-report-2026) ranked Langflow fourth in its 2026 Vulnerability Intelligence Report, based on exploitation probability, media coverage and threat actor activity. |
 | **AI agent activity** | [Palo Alto Networks Unit 42](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/) observed an AI agent attempt to exploit the flaw. The attempt failed. |
 | **Protection and training** | [Check Point](https://research.checkpoint.com/2026/23rd-march-threat-intelligence-report/) added intrusion prevention coverage. [INE](https://ine.com/blog/they-patched-the-door-but-left-the-window-open-inside-langflows-cve-2026-33017) built a hands-on lab around the finding. |
 
@@ -50,15 +51,25 @@ I went back to a part of Langflow that had already been patched and found a seco
 
 I found an **11-year-old flaw** in Samba. On an Active Directory domain controller, an ordinary local user could gain control of the entire domain. [Samba](https://www.samba.org/samba/security/CVE-2026-135115.html) names me as the original reporter. [Red Hat](https://www.cve.org/CVERecord?id=CVE-2026-135115) and [Canonical](https://ubuntu.com/security/notices/USN-9885-1) credit me by name.
 
+TrueNAS included the Samba fix in 25.10.10 for Community and Enterprise systems running SMB. [TrueNAS impact statement](https://security.truenas.com/scale/impact-statements/samba-2026-12-17-security-release/)
+
 [How I found it](https://medium.com/@aviral23/cve-2026-135115-how-i-found-an-11-year-old-samba-vulnerability-that-turns-a-local-user-into-a-ab73efce0b20) · [Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-135115/#cv-lab) · [California cybersecurity advisory](https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Samba-Patches-Unauthenticated-Memory-Disclosure-in-svcctl-Service.pdf) · [Ghana’s GARNET CSIRT](https://csirt.garnet.edu.gh/advisories/2026-021-samba-unauthenticated-password-hash-disclosure/)
 
 **PHP-FPM · [CVE-2026-129289](https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6) · 9.2 Critical**
 
 I co-reported a **10-year-old flaw** in how PHP-FPM handled consecutive requests on a persistent connection. It could lead to remote code execution. [The Hacker News](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html) quoted my account of the discovery. PHP shipped the fix in `8.2.36`, `8.3.37`, `8.4.28` and `8.5.13`.
 
+Cloudflare shipped a managed WAF rule in log mode. Wordfence confirmed code execution in an isolated WordPress lab, and Steve Gibson discussed the CVE on *Security Now!* episode 1106. [Cloudflare](https://blog.cloudflare.com/phpaftershell-waf-protection/) · [Wordfence](https://www.wordfence.com/blog/2026/11/cve-2026-129289-wordpress-php-vulnerabilities/) · [Episode notes](https://www.grc.com/sn/sn-1106-notes.pdf)
+
 <sub>**[My PHP-FPM write-up](https://medium.com/@aviral23/cve-2026-129289-how-i-found-a-critical-php-fpm-request-smuggling-rce-hidden-since-php-5-6-a62b4bee14b9)** · [Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-129289/#cv-lab) · [PowerSEC](https://powersec.io/blog/cve-2026-129289-wordpress-php-fpm-update)</sub>
 
 ### Identity infrastructure
+
+**OAuth2 Proxy · [CVE-2026-162896](https://www.cve.org/CVERecord?id=CVE-2026-162896) · 9.3 Critical (CVSS 4.0)**
+
+I co-reported a flaw that could let a signed-out visitor reach a protected route. VulnCheck credits me as one of six finders. OAuth2 Proxy released the fix in 7.15.5 on October 1. The CVE was published on December 31. [Finder credit and scores](https://www.cve.org/CVERecord?id=CVE-2026-162896) · [Upstream advisory](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) · [Portfolio case](https://www.aviralsrivastava.tech/cve/CVE-2026-162896/)
+
+[Kyberkit](https://kyberkit.com/en/articles/oauth2-proxy-cve-2026-162896-skip-auth-bypass) covered the 91-day gap between the fix and CVE publication. [Degreed](https://degreed.zendesk.com/hc/en-us/articles/32960251661084-Degreed-Not-Impacted-by-OAuth2-Proxy-Vulnerability-CVE-2026-162896) told customers it had reviewed its production environment and was unaffected.
 
 **authentik · [CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086) · 9.3 Critical**
 
@@ -69,13 +80,13 @@ I was reviewing an earlier fix when I independently found another login bypass i
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=5" alt="root@aviral — whoami" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=6" alt="root@aviral — whoami" width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=9" alt="14 published CVEs, including three Critical" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=10" alt="15 published CVEs, including four Critical" width="100%" />
 </div>
 
 ### `▓` Apache HTTP Server · TLS & HTTP/2
@@ -109,7 +120,7 @@ I was reviewing an earlier fix when I independently found another login bypass i
 <table>
 <tr>
 <td width="42%" align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/badge.svg?v=7" alt="Operator credential" width="290" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/badge.svg?v=8" alt="Operator credential" width="290" />
 </td>
 <td width="58%" valign="middle">
 
@@ -160,8 +171,6 @@ Personal best · **#34 worldwide** · **#10 in the United States**
 SQL injection in an AI agent platform. [**7.7 High**](https://github.com/Mintplex-Labs/anything-llm/security/advisories/GHSA-jwjx-mw2p-5wc7) · [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-32628) · [Research writeup](https://medium.com/@aviral23/i-found-a-sql-injection-in-an-ai-agent-ab2a02448047).
 
 ### `▓` Additional public disclosures
-
-I co-reported an authentication bypass in [OAuth2 Proxy](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) affecting deployments with path-based access rules. **GHSA-63jm-59jj-478j** carries a **9.1 Critical** rating and is counted separately from the 14 published CVEs.
 
 | Target | Finding | Severity | Status |
 |---|---|---|---|

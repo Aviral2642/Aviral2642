@@ -237,7 +237,6 @@
 <tspan x="188.1" y="558.5" fill="#c084fc" font-weight="400">sentencepiece</tspan>
 <tspan x="309.0" y="558.5" fill="#63809f" font-weight="400"> &#215;2  &#183;  </tspan>
 <tspan x="383.4" y="558.5" fill="#c084fc" font-weight="400">vllm</tspan>
-<tspan x="420.6" y="558.5" fill="#dbe7f5" font-weight="400">  &#183;  OAuth2 Proxy</tspan>
 </text>
 <clipPath id="cl18"><rect x="28.0" y="571.0" width="35.9" height="24"><animate attributeName="width" values="0;0;35.9;35.9;0" keyTimes="0;0.6931;0.7037;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl18)" filter="url(#gT)" xml:space="preserve">
