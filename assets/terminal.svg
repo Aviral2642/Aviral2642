@@ -103,121 +103,80 @@
 <tspan x="67.2" y="302.0" fill="#63809f" font-weight="400"> -l ./cves/</tspan>
 </text>
 <g opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.3427;0.4057;0.4062" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/><rect class="cur" x="28.0" y="289.0" width="9" height="18" fill="#39ffb0" opacity=".9"><animate attributeName="x" values="28.0;28.0;173.5;173.5" keyTimes="0;0.3427;0.3956;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></g>
-<clipPath id="cl9"><rect x="28.0" y="314.5" width="700.0" height="24"><animate attributeName="width" values="0;0;700.0;700.0;0" keyTimes="0;0.4242;0.4351;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl9)" filter="url(#gT)" xml:space="preserve">
-<tspan x="48.6" y="330.5" fill="#ff3b5c" font-weight="700">CVE-2026-33017</tspan>
-<tspan x="550.8" y="330.5" fill="#ff3b5c" font-weight="700">9.3</tspan>
-<tspan x="578.7" y="330.5" fill="#ff3b5c" font-weight="700">  KEV</tspan>
-</text>
-<text class="m" clip-path="url(#cl9)" xml:space="preserve">
-<tspan x="30.0" y="330.5" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="330.5" fill="#ff3b5c" font-weight="700">CVE-2026-33017</tspan>
-<tspan x="178.8" y="330.5" fill="#63809f" font-weight="400">  langflow      unauth rce              </tspan>
-<tspan x="550.8" y="330.5" fill="#ff3b5c" font-weight="700">9.3</tspan>
-<tspan x="578.7" y="330.5" fill="#ff3b5c" font-weight="700">  KEV</tspan>
-</text>
-<clipPath id="cl10"><rect x="28.0" y="343.0" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.4410;0.4519;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl10)" filter="url(#gT)" xml:space="preserve">
-<tspan x="48.6" y="359.0" fill="#ff8a3d" font-weight="700">CVE-2026-69258</tspan>
-<tspan x="550.8" y="359.0" fill="#ff8a3d" font-weight="700">8.8</tspan>
-</text>
-<text class="m" clip-path="url(#cl10)" xml:space="preserve">
-<tspan x="30.0" y="359.0" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="359.0" fill="#ff8a3d" font-weight="700">CVE-2026-69258</tspan>
-<tspan x="178.8" y="359.0" fill="#63809f" font-weight="400">  flowise       property injection      </tspan>
-<tspan x="550.8" y="359.0" fill="#ff8a3d" font-weight="700">8.8</tspan>
-</text>
-<clipPath id="cl11"><rect x="28.0" y="371.5" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.4578;0.4687;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl11)" filter="url(#gT)" xml:space="preserve">
-<tspan x="48.6" y="387.5" fill="#ff8a3d" font-weight="700">CVE-2026-73081</tspan>
-<tspan x="550.8" y="387.5" fill="#ff8a3d" font-weight="700">8.7</tspan>
-</text>
-<text class="m" clip-path="url(#cl11)" xml:space="preserve">
-<tspan x="30.0" y="387.5" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="387.5" fill="#ff8a3d" font-weight="700">CVE-2026-73081</tspan>
-<tspan x="178.8" y="387.5" fill="#63809f" font-weight="400">  activepieces  command injection       </tspan>
-<tspan x="550.8" y="387.5" fill="#ff8a3d" font-weight="700">8.7</tspan>
-</text>
-<clipPath id="cl12"><rect x="28.0" y="400.0" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.4746;0.4855;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl12)" xml:space="preserve">
-<tspan x="30.0" y="416.0" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="416.0" fill="#f5b942" font-weight="400">CVE-2026-73083</tspan>
-<tspan x="178.8" y="416.0" fill="#63809f" font-weight="400">  activepieces  sandbox escape          </tspan>
-<tspan x="550.8" y="416.0" fill="#f5b942" font-weight="400">7.6</tspan>
-</text>
-<clipPath id="cl13"><rect x="28.0" y="428.5" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.4914;0.5024;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl13)" xml:space="preserve">
-<tspan x="30.0" y="444.5" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="444.5" fill="#f5b942" font-weight="400">CVE-2026-32628</tspan>
-<tspan x="178.8" y="444.5" fill="#63809f" font-weight="400">  anythingllm   sql injection           </tspan>
-<tspan x="550.8" y="444.5" fill="#f5b942" font-weight="400">7.7</tspan>
-</text>
-<clipPath id="cl14"><rect x="28.0" y="457.0" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.5082;0.5192;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl14)" xml:space="preserve">
-<tspan x="30.0" y="473.0" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="473.0" fill="#39ffb0" font-weight="400">CVE-2026-73084</tspan>
-<tspan x="178.8" y="473.0" fill="#63809f" font-weight="400">  activepieces  oauth callback xss      </tspan>
-<tspan x="550.8" y="473.0" fill="#39ffb0" font-weight="400">6.1</tspan>
-</text>
-<clipPath id="cl15"><rect x="28.0" y="485.5" width="556.7" height="24"><animate attributeName="width" values="0;0;556.7;556.7;0" keyTimes="0;0.5250;0.5360;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
-<text class="m" clip-path="url(#cl15)" filter="url(#gT)" xml:space="preserve">
-<tspan x="48.6" y="501.5" fill="#00f0ff" font-weight="700">CVE-2026-53923</tspan>
-<tspan x="550.8" y="501.5" fill="#00f0ff" font-weight="700">5.3</tspan>
-</text>
-<text class="m" clip-path="url(#cl15)" xml:space="preserve">
-<tspan x="30.0" y="501.5" fill="#63809f" font-weight="400">  </tspan>
-<tspan x="48.6" y="501.5" fill="#00f0ff" font-weight="700">CVE-2026-53923</tspan>
-<tspan x="178.8" y="501.5" fill="#63809f" font-weight="400">  vllm          gpu memory disclosure   </tspan>
-<tspan x="550.8" y="501.5" fill="#00f0ff" font-weight="700">5.3</tspan>
-</text>
-<g transform="translate(649 330.5)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4550;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#ff3b5c">CVE-2026-129289</text>
-<text x="154" fill="#63809f">php-fpm</text>
-<text x="272" fill="#63809f">request smuggling</text>
-<text x="482" fill="#ff3b5c">9.2</text>
+<g transform="translate(32 328)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.425;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-162896</text><text x="151" fill="#dbe7f5">OAuth2 Proxy</text>
+<text x="288" fill="#8fb3d0">route authentication</text><text x="526" fill="#ff3b5c">9.3</text>
 </g>
-<g transform="translate(649 359.0)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4718;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#c084fc">CVE-2026-115563</text>
-<text x="154" fill="#63809f">mcp python</text>
-<text x="272" fill="#63809f">issuer confusion</text>
-<text x="482" fill="#c084fc">7.5</text>
+<g transform="translate(620 328)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.425;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-160086</text><text x="151" fill="#dbe7f5">authentik</text>
+<text x="288" fill="#8fb3d0">forward auth</text><text x="526" fill="#ff3b5c">9.3</text>
 </g>
-<g transform="translate(649 387.5)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.4886;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#c084fc">CVE-2026-104850</text>
-<text x="154" fill="#63809f">mcp ts</text>
-<text x="272" fill="#63809f">issuer confusion</text>
-<text x="482" fill="#c084fc">7.5</text>
+<g transform="translate(32 352)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.441;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-33017</text><text x="151" fill="#dbe7f5">Langflow</text>
+<text x="288" fill="#8fb3d0">public workflow RCE</text><text x="526" fill="#ff3b5c">9.3</text>
 </g>
-<g transform="translate(649 416.0)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5054;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#f5b942">CVE-2026-121991</text>
-<text x="154" fill="#63809f">mod_ssl</text>
-<text x="272" fill="#63809f">use after free</text>
-<text x="482" fill="#f5b942">7.4</text>
+<g transform="translate(620 352)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.441;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ff3b5c">CVE-2026-129289</text><text x="151" fill="#dbe7f5">PHP-FPM</text>
+<text x="288" fill="#8fb3d0">request smuggling</text><text x="526" fill="#ff3b5c">9.2</text>
 </g>
-<g transform="translate(649 444.5)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5222;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#ff9f2d">CVE-2026-141404</text>
-<text x="154" fill="#63809f">mod_http2</text>
-<text x="272" fill="#63809f">denial of service</text>
-<text x="482" fill="#ff9f2d">7.5</text>
+<g transform="translate(32 376)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.457;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-135115</text><text x="151" fill="#dbe7f5">Samba</text>
+<text x="288" fill="#8fb3d0">local RPC privileges</text><text x="526" fill="#ffba65">8.8</text>
 </g>
-<g transform="translate(649 473)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5390;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#ff3b5c">CVE-2026-160086</text>
-<text x="154" fill="#8fb3d0">authentik</text>
-<text x="272" fill="#8fb3d0">login bypass</text>
-<text x="482" fill="#ff3b5c">9.3</text>
+<g transform="translate(620 376)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.457;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-69258</text><text x="151" fill="#dbe7f5">Flowise</text>
+<text x="288" fill="#8fb3d0">property injection</text><text x="526" fill="#ffba65">8.8</text>
 </g>
-<g transform="translate(649 501.5)" class="m">
-<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.5558;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
-<text fill="#ff8a3d">CVE-2026-135115</text>
-<text x="154" fill="#8fb3d0">samba</text>
-<text x="272" fill="#8fb3d0">privilege escalation</text>
-<text x="482" fill="#ff8a3d">8.8</text>
+<g transform="translate(32 400)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.473;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-73081</text><text x="151" fill="#dbe7f5">Activepieces</text>
+<text x="288" fill="#8fb3d0">command injection</text><text x="526" fill="#ffba65">8.7</text>
+</g>
+<g transform="translate(620 400)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.473;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-32628</text><text x="151" fill="#dbe7f5">AnythingLLM</text>
+<text x="288" fill="#8fb3d0">SQL injection</text><text x="526" fill="#ffba65">7.7</text>
+</g>
+<g transform="translate(32 424)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.489;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-73083</text><text x="151" fill="#dbe7f5">Activepieces</text>
+<text x="288" fill="#8fb3d0">sandbox isolation</text><text x="526" fill="#ffba65">7.6</text>
+</g>
+<g transform="translate(620 424)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.489;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-141404</text><text x="151" fill="#dbe7f5">mod_http2</text>
+<text x="288" fill="#8fb3d0">denial of service</text><text x="526" fill="#ffba65">7.5</text>
+</g>
+<g transform="translate(32 448)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.505;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-104850</text><text x="151" fill="#dbe7f5">MCP TS SDK</text>
+<text x="288" fill="#8fb3d0">OAuth credentials</text><text x="526" fill="#ffba65">7.5</text>
+</g>
+<g transform="translate(620 448)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.505;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-115563</text><text x="151" fill="#dbe7f5">MCP Python SDK</text>
+<text x="288" fill="#8fb3d0">OAuth credentials</text><text x="526" fill="#ffba65">7.5</text>
+</g>
+<g transform="translate(32 472)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.521;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#ffba65">CVE-2026-121991</text><text x="151" fill="#dbe7f5">mod_ssl</text>
+<text x="288" fill="#8fb3d0">use after free</text><text x="526" fill="#ffba65">7.4</text>
+</g>
+<g transform="translate(620 472)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.521;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#52dbea">CVE-2026-73084</text><text x="151" fill="#dbe7f5">Activepieces</text>
+<text x="288" fill="#8fb3d0">OAuth callback XSS</text><text x="526" fill="#52dbea">6.1</text>
+</g>
+<g transform="translate(32 496)" class="m" font-size="13.5">
+<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.537;.985;1" dur="11.9s" repeatCount="indefinite" calcMode="discrete"/>
+<text fill="#52dbea">CVE-2026-53923</text><text x="151" fill="#dbe7f5">vLLM</text>
+<text x="288" fill="#8fb3d0">GPU memory disclosure</text><text x="526" fill="#52dbea">5.3</text>
 </g>
 <clipPath id="cl16"><rect x="28.0" y="514.0" width="287.0" height="24"><animate attributeName="width" values="0;0;287.0;287.0;0" keyTimes="0;0.5418;0.6477;0.985;1" dur="11.9s" repeatCount="indefinite" calcMode="linear"/></rect></clipPath>
 <text class="m" clip-path="url(#cl16)" filter="url(#gT)" xml:space="preserve">

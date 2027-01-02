@@ -39,11 +39,25 @@ I went back to a part of Langflow that had already been patched and found a seco
 | After disclosure | Independent record |
 |---|---|
 | **20 hours** | [Sysdig](https://www.sysdig.com/blog/cve-2026-33017-how-attackers-compromised-langflow-ai-pipelines-in-20-hours) observed the first exploitation attempts within 20 hours of the public advisory. [CISA](https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-33017) added the CVE to its Known Exploited Vulnerabilities catalog. |
-| **Fourth of 15** | [Detectify](https://detectify.com/vulnerability-intel-report-2026) ranked Langflow fourth in its 2026 Vulnerability Intelligence Report, based on exploitation probability, media coverage and threat actor activity. |
+| **Year-end rankings** | [S4E](https://s4e.io/blog/top-10-ai-vulnerabilities-2026) placed Langflow second among its ten AI vulnerabilities of the year. [Detectify](https://detectify.com/vulnerability-intel-report-2026) ranked Langflow fourth in its 2026 Vulnerability Intelligence Report, based on exploitation probability, media coverage and threat actor activity. |
 | **AI agent activity** | [Palo Alto Networks Unit 42](https://unit42.paloaltonetworks.com/autonomous-ai-cyber-attack-campaign/) observed an AI agent attempt to exploit the flaw. The attempt failed. |
 | **Protection and training** | [Check Point](https://research.checkpoint.com/2026/23rd-march-threat-intelligence-report/) added intrusion prevention coverage. [INE](https://ine.com/blog/they-patched-the-door-but-left-the-window-open-inside-langflows-cve-2026-33017) built a hands-on lab around the finding. |
 
 <sub>[Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-33017/#cv-lab) · **[Medium](https://medium.com/@aviral23/cve-2026-33017-how-i-found-an-unauthenticated-rce-in-langflow-by-reading-the-code-they-already-dc96cdce5896)** · **[HackerNoon](https://hackernoon.com/u/aviralxroot)** · Advisory **[GHSA-vwmf-pq79-vjvx](https://github.com/langflow-ai/langflow/security/advisories/GHSA-vwmf-pq79-vjvx)** · **[NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-33017)**</sub>
+
+### Identity infrastructure
+
+**OAuth2 Proxy · [CVE-2026-162896](https://www.cve.org/CVERecord?id=CVE-2026-162896) · 9.3 Critical (CVSS 4.0)**
+
+I co-reported a flaw that could let a signed-out visitor reach a protected route. VulnCheck credits me as one of six finders. OAuth2 Proxy released the fix in 7.15.5 on October 1. The CVE was published on December 31. [Finder credit and scores](https://www.cve.org/CVERecord?id=CVE-2026-162896) · [Upstream advisory](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) · [Portfolio case](https://www.aviralsrivastava.tech/cve/CVE-2026-162896/)
+
+[Kyberkit](https://kyberkit.com/en/articles/oauth2-proxy-cve-2026-162896-skip-auth-bypass) covered the 91-day gap between the fix and CVE publication. [Degreed](https://degreed.zendesk.com/hc/en-us/articles/32960251661084-Degreed-Not-Impacted-by-OAuth2-Proxy-Vulnerability-CVE-2026-162896) told customers it had reviewed its production environment and was unaffected.
+
+**authentik · [CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086) · 9.3 Critical**
+
+I was reviewing an earlier fix when I independently found another login bypass in nginx forward auth. Affected applications could accept reads and writes from a visitor who had never signed in. [VulnCheck](https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-nginx-forward-auth-path-normalization) lists me among the finders.
+
+[My write-up](https://medium.com/@aviral23/cve-2026-160086-authentik-patched-an-authentication-bypass-i-found-another-way-in-35fb57eb2eee) · [Vendor advisory](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) · [CVSS 4.0 and 3.1](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
 
 ### Two flaws hidden for a decade
 
@@ -63,31 +77,40 @@ Cloudflare shipped a managed WAF rule in log mode. Wordfence confirmed code exec
 
 <sub>**[My PHP-FPM write-up](https://medium.com/@aviral23/cve-2026-129289-how-i-found-a-critical-php-fpm-request-smuggling-rce-hidden-since-php-5-6-a62b4bee14b9)** · [Patch review](https://www.aviralsrivastava.tech/cve/CVE-2026-129289/#cv-lab) · [PowerSEC](https://powersec.io/blog/cve-2026-129289-wordpress-php-fpm-update)</sub>
 
-### Identity infrastructure
-
-**OAuth2 Proxy · [CVE-2026-162896](https://www.cve.org/CVERecord?id=CVE-2026-162896) · 9.3 Critical (CVSS 4.0)**
-
-I co-reported a flaw that could let a signed-out visitor reach a protected route. VulnCheck credits me as one of six finders. OAuth2 Proxy released the fix in 7.15.5 on October 1. The CVE was published on December 31. [Finder credit and scores](https://www.cve.org/CVERecord?id=CVE-2026-162896) · [Upstream advisory](https://github.com/oauth2-proxy/oauth2-proxy/security/advisories/GHSA-63jm-59jj-478j) · [Portfolio case](https://www.aviralsrivastava.tech/cve/CVE-2026-162896/)
-
-[Kyberkit](https://kyberkit.com/en/articles/oauth2-proxy-cve-2026-162896-skip-auth-bypass) covered the 91-day gap between the fix and CVE publication. [Degreed](https://degreed.zendesk.com/hc/en-us/articles/32960251661084-Degreed-Not-Impacted-by-OAuth2-Proxy-Vulnerability-CVE-2026-162896) told customers it had reviewed its production environment and was unaffected.
-
-**authentik · [CVE-2026-160086](https://www.cve.org/CVERecord?id=CVE-2026-160086) · 9.3 Critical**
-
-I was reviewing an earlier fix when I independently found another login bypass in nginx forward auth. Affected applications could accept reads and writes from a visitor who had never signed in. [VulnCheck](https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-nginx-forward-auth-path-normalization) lists me among the finders.
-
-[My write-up](https://medium.com/@aviral23/cve-2026-160086-authentik-patched-an-authentication-bypass-i-found-another-way-in-35fb57eb2eee) · [Vendor advisory](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) · [CVSS 4.0 and 3.1](https://nvd.nist.gov/vuln/detail/CVE-2026-160086)
-
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=6" alt="root@aviral — whoami" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/terminal.svg?v=7" alt="root@aviral — whoami" width="100%" />
 </div>
 
 <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/divider.svg?v=2" width="100%" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=10" alt="15 published CVEs, including four Critical" width="100%" />
+  <img src="https://raw.githubusercontent.com/Aviral2642/Aviral2642/main/assets/threat.svg?v=11" alt="15 published CVEs, including four Critical" width="100%" />
 </div>
+
+<details>
+<summary>All 15 published findings by CVSS score</summary>
+
+| CVSS | Product | Finding |
+|---:|---|---|
+| 9.3 Critical | OAuth2 Proxy | [CVE-2026-162896](https://www.aviralsrivastava.tech/cve/CVE-2026-162896/) · Authentication bypass in path-based access rules |
+| 9.3 Critical | authentik | [CVE-2026-160086](https://www.aviralsrivastava.tech/cve/CVE-2026-160086/) · Login bypass in nginx forward auth |
+| 9.3 Critical | Langflow | [CVE-2026-33017](https://www.aviralsrivastava.tech/cve/CVE-2026-33017/) · Unauthenticated remote code execution |
+| 9.2 Critical | PHP-FPM | [CVE-2026-129289](https://www.aviralsrivastava.tech/cve/CVE-2026-129289/) · PHP-FPM request smuggling through an unread request body |
+| 8.8 High | Samba | [CVE-2026-135115](https://www.aviralsrivastava.tech/cve/CVE-2026-135115/) · Local privilege escalation in Samba RPC |
+| 8.8 High | Flowise | [CVE-2026-69258](https://www.aviralsrivastava.tech/cve/CVE-2026-69258/) · Property injection into the flow execution context |
+| 8.7 High | Activepieces | [CVE-2026-73081](https://www.aviralsrivastava.tech/cve/CVE-2026-73081/) · Command injection before the sandbox exists |
+| 7.7 High | AnythingLLM | [CVE-2026-32628](https://www.aviralsrivastava.tech/cve/CVE-2026-32628/) · SQL injection through an agent tool call |
+| 7.6 High | Activepieces | [CVE-2026-73083](https://www.aviralsrivastava.tech/cve/CVE-2026-73083/) · V8 isolate bypass through module loading |
+| 7.5 High | Apache HTTP Server | [CVE-2026-141404](https://www.aviralsrivastava.tech/cve/CVE-2026-141404/) · Denial of service in mod_http2 stream handling |
+| 7.5 High | MCP TypeScript SDK | [CVE-2026-104850](https://www.aviralsrivastava.tech/cve/CVE-2026-104850/) · Stored OAuth credentials followed the server’s directions |
+| 7.5 High | MCP Python SDK | [CVE-2026-115563](https://www.aviralsrivastava.tech/cve/CVE-2026-115563/) · OAuth credentials sent to the wrong issuer |
+| 7.4 High | Apache HTTP Server | [CVE-2026-121991](https://www.aviralsrivastava.tech/cve/CVE-2026-121991/) · Use-after-free in mod_ssl client certificate checks |
+| 6.1 Medium | Activepieces | [CVE-2026-73084](https://www.aviralsrivastava.tech/cve/CVE-2026-73084/) · Reflected XSS in the OAuth redirect endpoint |
+| 5.3 Medium | vLLM | [CVE-2026-53923](https://www.aviralsrivastava.tech/cve/CVE-2026-53923/) · Cross-tenant GPU memory disclosure |
+
+</details>
 
 ### `▓` Apache HTTP Server · TLS & HTTP/2
 
@@ -238,6 +261,7 @@ SQL injection in an AI agent platform. [**7.7 High**](https://github.com/Mintple
 
 | Research | Named credits and interviews |
 |---|---|
+| **OAuth2 Proxy** | [VulnCheck](https://www.vulncheck.com/advisories/oauth2-proxy-7.5.1-before-7.15.5-authentication-bypass-via-skip-auth-path-matching) and [Lutra Security](https://fieldguide.lutrasecurity.com/CVE-2026-162896/) list my finder credit. [Kyberkit](https://kyberkit.com/en/articles/oauth2-proxy-cve-2026-162896-skip-auth-bypass) examined the 91-day gap between the fix and CVE publication. |
 | **Samba** | [Samba](https://www.samba.org/samba/security/CVE-2026-135115.html) writes “Originally reported by Aviral Srivastava.” [Red Hat](https://www.cve.org/CVERecord?id=CVE-2026-135115) and [Ubuntu](https://ubuntu.com/security/notices/USN-9885-1) also name me. |
 | **authentik** | [VulnCheck](https://www.vulncheck.com/advisories/authentik-before-2026.5.9-and-2026.8.7-authentication-bypass-via-nginx-forward-auth-path-normalization) and the [maintainers](https://github.com/goauthentik/authentik/security/advisories/GHSA-55mc-jpww-xm3p) credit my GitHub handle, `Aviral2642`. |
 | **vLLM and MCP Python SDK** | Snyk credits me for the [vLLM discovery](https://security.snyk.io/vuln/SNYK-PYTHON-VLLM-17372775) and as a co-reporter on the [MCP Python SDK](https://security.snyk.io/vuln/SNYK-PYTHON-MCP-22733193). |
@@ -251,6 +275,7 @@ SQL injection in an AI agent platform. [**7.7 High**](https://github.com/Mintple
 <details>
 <summary><b><code>▶</code> SIGNAL INTERCEPT — More coverage and security notices</b></summary>
 
+- **OAuth2 Proxy** · [Valitron AB](https://www.valitron.se/lang/en/news/2026-12-31-oauth2-proxy-cve-2026-162896/) · [ThreatsEye](https://www.threatseye.io/blog/oauth2-proxy-skip-auth-flaw-two-readings-of-one-url-let-attackers-walk-past-logi) · [Walterstein](https://walterstein.eu/en/security-alerts/oauth2-proxy-cve-2026-162896) · [Brandefense](https://brandefense.io/knowledge-hub/vulnerabilities/cve-2026-162896/) · [Degreed customer assessment](https://degreed.zendesk.com/hc/en-us/articles/32960251661084-Degreed-Not-Impacted-by-OAuth2-Proxy-Vulnerability-CVE-2026-162896)
 - **Samba** · [California OES](https://www.caloes.ca.gov/wp-content/uploads/CSIC_Cyber_Advisory_Samba-Patches-Unauthenticated-Memory-Disclosure-in-svcctl-Service.pdf) · [GARNET CSIRT](https://csirt.garnet.edu.gh/advisories/2026-021-samba-unauthenticated-password-hash-disclosure/) · [ForeThreat](https://forethreat.com/news/samba-cve-2026-125632-cve-2026-135113-dec-2026/)
 - **authentik** · [CyberSIXT](https://cybersixt.com/originals/authentik-cve-2026-160086) · [Rescana](https://www.rescana.com/post/authentik-cve-2026-160087-cve-2026-160086-oauth2-proxy-authentication-bypass-upgrade-now) · [ForeThreat](https://forethreat.com/news/authentik-cve-2026-160086-nginx-forward-auth-bypass-dec-2026/)
 - **Apache HTTP Server** · [KrCERT/CC](https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000133&categoryCode=&menuNo=205020&nttId=73326&pageIndex=4&searchCnd=1&searchWrd=) · [Tenable Nessus](https://www.tenable.com/plugins/nessus/397523) · [Valtry on mod_ssl](https://valtry.co.uk/news/apache-mod-ssl-sslverifyclient-use-after-free-cve-2026-121991) · [NHS England alert](https://digital.nhs.uk/cyber-alerts/2026/cc-4917) · [Ubuntu USN-9784-1](https://ubuntu.com/security/notices/USN-9784-1) · [FreeBSD](https://vuxml.freebsd.org/freebsd/d7df3f2e-f456-11f1-8d35-618324248633.html) · [Apache announcement via Openwall](https://www.openwall.com/lists/oss-security/2026/12/09/29)
